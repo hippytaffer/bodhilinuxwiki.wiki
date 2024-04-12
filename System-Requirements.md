@@ -1,6 +1,6 @@
 ### Minimum:
 
-    32bit, 500MHz Processor (including [Non-PAE](https://en.wikipedia.org/wiki/Physical_Address_Extension))
+    32bit, 500MHz Processor
     512MB** of RAM
     5GB of drive space
 
