@@ -1,5 +1,3 @@
-# Bodhi Linux 7.0.0, System Requirements:
-
 ### Minimum:
 
     32bit, 500MHz Processor (including [Non-PAE](https://en.wikipedia.org/wiki/Physical_Address_Extension))
