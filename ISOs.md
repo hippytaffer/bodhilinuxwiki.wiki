@@ -31,13 +31,13 @@ The Bodhi Linux Standard release features a minimalist base install allowing the
 
 **HWE**
 
-Bodhi Linux HWE (aka Hardware Enablement) is built on top of [Standard](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#Standard) (for desktop and workstation computers created in the last decade) and is all about catching up with the newest hardware technologies. If your processor is capable of running a 64-bit operating system, and newer hardware support, you should be using this release. Approximately a 1.3 GB download.
+Bodhi Linux HWE (aka Hardware Enablement) is built on top of Standard (for desktop and workstation computers created in the last decade) and is all about catching up with the newest hardware technologies. If your processor is capable of running a 64-bit operating system, and newer hardware support, you should be using this release. Approximately a 1.3 GB download.
 
 [Download](https://www.bodhilinux.com/download/)
 
 **s76**
  
-Bodhi Linux s76 is also built on top of [Standard](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#Standard) and features a more bleeding-edge kernel than the HWE release provides. If your processor is capable of running a 64-bit operating system, and your hardware support is so new not even the HWE kernel supports it, you should be using this release. Approximately a 1.3 GB download.
+Bodhi Linux s76 is also built on top of Standard and features a more bleeding-edge kernel than the HWE release provides. If your processor is capable of running a 64-bit operating system, and your hardware support is so new not even the HWE kernel supports it, you should be using this release. Approximately a 1.3 GB download.
 
 Bodhi Linux s76 7.0.0 release features a 6.4.6-76060406 kernel version.
 
@@ -47,7 +47,7 @@ Note: The Nvidia legacy PPA currently is only patched for support up to the Linu
 
 **AppPack**
 
-Bodhi Linux AppPack (built on top of [Standard](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#Standard)), comes with a variety of additional themes, and applications when compared to Standard, these are listed below.
+Bodhi Linux AppPack (built on top of Standard), comes with a variety of additional themes, and applications when compared to Standard, these are listed below.
 
 Bodhi Linux AppPack 7.0.0 release features a 5.4.0-156 kernel version.
 
