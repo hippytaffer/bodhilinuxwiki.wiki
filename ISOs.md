@@ -51,50 +51,56 @@ Bodhi Linux AppPack (built on top of [Standard](https://www.bodhilinux.com/w/sel
 
 Bodhi Linux AppPack 7.0.0 release features a 5.4.0-156 kernel version.
 
-    Accessories
-        [Mousepad](https://docs.xfce.org/apps/mousepad/start) Text Editor
-        [Cherrytree](https://www.giuspen.net/cherrytree/) Notes
-        [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager
-        [Qalculate](https://www.bodhilinux.com/a/qalculate/) Calculator
-        [aRandr](https://github.com/haad/arandr) Monitor Settings
-        [Gnome Language Selector](https://manpages.ubuntu.com/manpages/trusty/en/man1/gnome-language-selector.1.html)
-        [Geany](https://www.bodhilinux.com/a/geany/) Text Editor
-        [Engrampa](https://github.com/mate-desktop/engrampa) archive manager
-     Games
-        [AisleRiot Solitaire](https://www.bodhilinux.com/a/aisleriot-solitaire/)
-        [Extreme Tux Race](https://sourceforge.net/projects/extremetuxracer/)r
-        [Frozen-Bubble](https://www.bodhilinux.com/a/frozen-bubble/)
-    Graphics
-        [Drawing](https://apps.gnome.org/Drawing/) Graphics tool
-        [GIMP](https://www.bodhilinux.com/a/gimp/) Graphics Tool
-        [ePhoto](https://www.bodhilinux.com/a/ephoto/) Image Viewer
-    Internet
-        [Chromium](https://www.bodhilinux.com/a/firefox/) Web Browser
-        [FileZilla](https://www.bodhilinux.com/a/filezilla/) FTP Client
-        [Pidgin](https://www.bodhilinux.com/a/pidgin/) Instant Messaging
-        [HexChat](https://www.bodhilinux.com/a/hexchat/) IRC
-        [Discord](https://discord.com/) Instant Messaging
-        [Sylpheed](https://sylpheed.sraoss.jp/en/) e-mail Client
-    Sound & Video
-        [Audacious](https://audacious-media-player.org/) Audio player
-        [SMplayer](https://www.bodhilinux.com/a/smplayer/) Media Player
-        [Kazam](https://github.com/henrywoo/kazam) Desktop Screen Recorder
-        [Pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) Pulse Audio Control
-    Office
-        [Libre Office](https://www.bodhilinux.com/a/libre-office/)
-        [Evince](https://www.bodhilinux.com/a/evince/) Document Viewer
-        [Orage](https://docs.xfce.org/apps/orage/start) Calendar
-    System Tools
-        [Printer Support](https://www.bodhilinux.com/a/printer-support/)
-        [Timeshift](https://teejeetech.com/timeshift/) (system restore utility)
-        [Synaptic](https://www.bodhilinux.com/a/synaptic/) Package Manager
-        [Nala](https://github.com/volitank/nala) a CLI apt frontend
-        [Evisum](https://www.bodhilinux.com/a/evisum/) Process and system monitor
-        [Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator
-    And much more !!
+**Accessories**
+* [Mousepad](https://docs.xfce.org/apps/mousepad/start) Text Editor
+* [Cherrytree](https://www.giuspen.net/cherrytree/) Notes
+* [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager
+* [Qalculate](https://www.bodhilinux.com/a/qalculate/) Calculator
+* [aRandr](https://github.com/haad/arandr) Monitor Settings
+* [Gnome Language Selector](https://manpages.ubuntu.com/manpages/trusty/en/man1/gnome-language-selector.1.html)
+* [Geany](https://www.bodhilinux.com/a/geany/) Text Editor
+* [Engrampa](https://github.com/mate-desktop/engrampa) archive manager
+
+**Games**
+* [AisleRiot Solitaire](https://www.bodhilinux.com/a/aisleriot-solitaire/)
+* [Extreme Tux Race](https://sourceforge.net/projects/extremetuxracer/)r
+* [Frozen-Bubble](https://www.bodhilinux.com/a/frozen-bubble/)
+
+**Graphics**
+* [Drawing](https://apps.gnome.org/Drawing/) Graphics tool
+* [GIMP](https://www.bodhilinux.com/a/gimp/) Graphics Tool
+* [ePhoto](https://www.bodhilinux.com/a/ephoto/) Image Viewer
+
+**Internet**
+* [Chromium](https://www.bodhilinux.com/a/firefox/) Web Browser
+* [FileZilla](https://www.bodhilinux.com/a/filezilla/) FTP Client
+* [Pidgin](https://www.bodhilinux.com/a/pidgin/) Instant Messaging
+* [HexChat](https://www.bodhilinux.com/a/hexchat/) IRC
+* [Discord](https://discord.com/) Instant Messaging
+* [Sylpheed](https://sylpheed.sraoss.jp/en/) e-mail Client
+
+**Sound & Video**
+* [Audacious](https://audacious-media-player.org/) Audio player
+* [SMplayer](https://www.bodhilinux.com/a/smplayer/) Media Player
+* [Kazam](https://github.com/henrywoo/kazam) Desktop Screen Recorder
+* [Pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) Pulse Audio Control
+
+**Office**
+* [Libre Office](https://www.bodhilinux.com/a/libre-office/)
+* [Evince](https://www.bodhilinux.com/a/evince/) Document Viewer
+* [Orage](https://docs.xfce.org/apps/orage/start) Calendar
+
+**System Tools**
+* [Printer Support](https://www.bodhilinux.com/a/printer-support/)
+* [Timeshift](https://teejeetech.com/timeshift/) (system restore utility)
+* [Synaptic](https://www.bodhilinux.com/a/synaptic/) Package Manager
+* [Nala](https://github.com/volitank/nala) a CLI apt frontend
+* [Evisum](https://www.bodhilinux.com/a/evisum/) Process and system monitor
+* [Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator
+And much more !!
 
 [Download](https://www.bodhilinux.com/download/)
 
 **Legacy**
 
-Currently in Beta. Ask on our forum or discord for the download link to help us road test it!
+Currently in Beta. Ask on our [forum](https://bodhilinux.boards.net/) or [discord](https://discord.com/invite/pvB7MSf) for the download link to help us road test it!
