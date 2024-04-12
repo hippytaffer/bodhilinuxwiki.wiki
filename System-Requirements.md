@@ -10,4 +10,4 @@
     768MB of RAM
     10GB of drive space
 
-****NOTE: The Bodhi installer runs best with more than 512MB of RAM (ideally 1GB or more). With 512MB RAM, the Bodhi Linux installer will work, but it will work slowly. After installation, you will find Bodhi runs reasonably well with 512MB RAM.
+**NOTE:** The Bodhi installer runs best with more than 512MB of RAM (ideally 1GB or more). With 512MB RAM, the Bodhi Linux installer will work, but it will work slowly. After installation, you will find Bodhi runs reasonably well with 512MB RAM.
