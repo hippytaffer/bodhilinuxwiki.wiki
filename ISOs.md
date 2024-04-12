@@ -18,7 +18,7 @@ Bodhi Linux Standard 7.0.0 release features a 5.15.0-78 kernel version.
 
 The Bodhi Linux Standard release features a minimalist base install allowing the user to add exactly what they want with no extra frills by default. The current 7.0.0 default application set for the standard release is:
 
-    [Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator
+[Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator
     [Chromium](https://www.bodhilinux.com/a/chromium/) Web Browser
     [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager with archive plugin
     [Leafpad](https://www.bodhilinux.com/a/leafpad/) Text Editor
