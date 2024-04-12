@@ -1,9 +1,11 @@
-Bodhi Linux offers four different ISO images in each release; Standard, AppPack, and Legacy*, HWE (Hardware Enablement), and s76 (Based on a bleeding edge kernel packaged by System 76).
+Bodhi Linux now offers five different ISO images in each release:
 
-    [Standard](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#Standard)
-    [HWE](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#HWE)
-    [s76](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#s76)
-    [AppPack](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/#AppPack)
+* Standard
+* Legacy (32bit)
+* HWE
+* s76
+* AppPack
+
 
 Standard
 
