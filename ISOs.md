@@ -15,17 +15,17 @@ Bodhi Linux Standard 7.0.0 release features a 5.15.0-78 kernel version.
 
 The Bodhi Linux Standard release features a minimalist base install allowing the user to add exactly what they want with no extra frills by default. The current 7.0.0 default application set for the standard release is:
 
-[Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator
-    [Chromium](https://www.bodhilinux.com/a/chromium/) Web Browser
-    [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager with archive plugin
-    [Leafpad](https://www.bodhilinux.com/a/leafpad/) Text Editor
-    [ePhoto](https://www.bodhilinux.com/a/ephoto/) Image Viewer
-    [aRandr](https://github.com/haad/arandr) Monitor Settings
-    [Web Browser Manager](https://github.com/ryenigma/web-browser-manager/)
-    [Engrampa](https://github.com/mate-desktop/engrampa) File Archiver
-    [Pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) Pulse Audio Control
-    [Gnome Language Selector](https://manpages.ubuntu.com/manpages/trusty/en/man1/gnome-language-selector.1.html)
-    [Synaptic Package Manager](https://www.bodhilinux.com/w/synaptic-package-manager/)
+[Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator,
+    [Chromium](https://www.bodhilinux.com/a/chromium/) Web Browser,
+    [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager with archive plugin,
+    [Leafpad](https://www.bodhilinux.com/a/leafpad/) Text Editor,
+    [ePhoto](https://www.bodhilinux.com/a/ephoto/) Image Viewer,
+    [aRandr](https://github.com/haad/arandr) Monitor Settings,
+    [Web Browser Manager](https://github.com/ryenigma/web-browser-manager/),
+    [Engrampa](https://github.com/mate-desktop/engrampa) File Archiver,
+    [Pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) Pulse Audio Control,
+    [Gnome Language Selector](https://manpages.ubuntu.com/manpages/trusty/en/man1/gnome-language-selector.1.html),
+    [Synaptic Package Manager](https://www.bodhilinux.com/w/synaptic-package-manager/),
 
 [Download](https://www.bodhilinux.com/download/)
 
