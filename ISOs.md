@@ -1,5 +1,3 @@
-[NB-Add minimum requirements]
-
 Bodhi Linux comes in six flavours:
 
 * Standard Edition
