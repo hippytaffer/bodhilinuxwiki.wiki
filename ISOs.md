@@ -1,55 +1,57 @@
-Bodhi Linux now offers five different ISO images in each release:
+[NB-Add minimum requirements]
 
-* Standard
-* Legacy (32bit)
-* HWE
-* s76
-* AppPack
+Bodhi Linux comes in six flavours:
 
+* Standard Edition
+* Debian Edition (Currently in Beta)
+* HWE Edition
+* s76 Edition
+* AppPack Edition
+* Legacy (32bit) Edition
 
-**Standard**
+**Standard Edition**
 
-Bodhi Linux Standard. This is the platform standard for desktop and workstation computers created in the last decade. If your processor is capable of running a 64-bit operating system, you should be using this release. Approximately a 1.3 GB download.
+Bodhi Linux Standard Edition (BL7 DE) is based on the latest Ubuntu LTS with a minimal and lightweight base designed to allow you the user, the freedom to build your own workstation exactly as you want it, with no bloat or cruft that you don't want or need. If your machine was made within the last decade or so and has a 64bit processor, BL7-SE will make your machine fly.
 
-Bodhi Linux Standard 7.0.0 release features a 5.15.0-78 kernel version.
+The current 7.0.0 default application set for the standard release is:
 
-The Bodhi Linux Standard release features a minimalist base install allowing the user to add exactly what they want with no extra frills by default. The current 7.0.0 default application set for the standard release is:
+* [Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator
+* [Chromium](https://www.bodhilinux.com/a/chromium/) Web Browser
+* [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager with archive plugin
+* [Leafpad](https://www.bodhilinux.com/a/leafpad/) Text Editor
+* [ePhoto](https://www.bodhilinux.com/a/ephoto/) Image Viewer
+* [aRandr](https://github.com/haad/arandr) Monitor Settings
+* [Web Browser Manager](https://github.com/ryenigma/web-browser-manager/)
+* [Engrampa](https://github.com/mate-desktop/engrampa) File Archiver
+* [Pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) Pulse Audio Control
+* [Gnome Language Selector](https://manpages.ubuntu.com/manpages/trusty/en/man1/gnome-language-selector.1.html)
+* [Synaptic Package Manager](https://www.bodhilinux.com/w/synaptic-package-manager/)
 
-[Terminology](https://www.enlightenment.org/about-terminology) Terminal Emulator,
-    [Chromium](https://www.bodhilinux.com/a/chromium/) Web Browser,
-    [Thunar](https://www.bodhilinux.com/a/thunar/) File Manager with archive plugin,
-    [Leafpad](https://www.bodhilinux.com/a/leafpad/) Text Editor,
-    [ePhoto](https://www.bodhilinux.com/a/ephoto/) Image Viewer,
-    [aRandr](https://github.com/haad/arandr) Monitor Settings,
-    [Web Browser Manager](https://github.com/ryenigma/web-browser-manager/),
-    [Engrampa](https://github.com/mate-desktop/engrampa) File Archiver,
-    [Pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) Pulse Audio Control,
-    [Gnome Language Selector](https://manpages.ubuntu.com/manpages/trusty/en/man1/gnome-language-selector.1.html),
-    [Synaptic Package Manager](https://www.bodhilinux.com/w/synaptic-package-manager/),
+[Download 1.3Gb](https://www.bodhilinux.com/download/)
 
-[Download](https://www.bodhilinux.com/download/)
+**Debian Edition**
 
-**HWE**
+Bodhi Linux Debian Edition also has a minimal and lightweight base designed to allow you the user, the freedom to build your own workstation exactly as you want it. If your machine was made within the last decade or so and has a 64bit processor, BL7-DE will make your machine fly but with a Debian Base. BL7-DE is currently in beta, but feel free to [download it](https://sourceforge.net/projects/bodhilinux/files/7.0.0-beta/), and give it a road test. [Let us know what you think!](https://bodhilinux.boards.net/)
 
-Bodhi Linux HWE (aka Hardware Enablement) is built on top of Standard (for desktop and workstation computers created in the last decade) and is all about catching up with the newest hardware technologies. If your processor is capable of running a 64-bit operating system, and newer hardware support, you should be using this release. Approximately a 1.3 GB download.
+**Hardware Enablement Edition**
 
-[Download](https://www.bodhilinux.com/download/)
+BL7-HWE is the same as BL7-SE but with the most recent kernel to make most of the newest hardware.
+
+[Download - 1.3Gb](https://www.bodhilinux.com/download/)
 
 **s76**
  
-Bodhi Linux s76 is also built on top of Standard and features a more bleeding-edge kernel than the HWE release provides. If your processor is capable of running a 64-bit operating system, and your hardware support is so new not even the HWE kernel supports it, you should be using this release. Approximately a 1.3 GB download.
+Bodhi Linux s76 is the same as BL-SE but with the even more bleeding-edge 6.4.6-76060406 kernel. If your hardware is so new that even the HWE kernel isn't getting the most out of it, then BL-s76 is for you!
 
-Bodhi Linux s76 7.0.0 release features a 6.4.6-76060406 kernel version.
+[Download - 1.3Gb](https://www.bodhilinux.com/download/)
 
-Note: The Nvidia legacy PPA currently is only patched for support up to the Linux kernel version 6.3, so if you need the nvidia-graphics-drivers-340 do not use the s76 Release.
+Note: At the time of writing the Nvidia legacy PPA is only patched for support up to Linux kernel version 6.3, therefore, do not use BL-HWE with nvidia-graphics-drivers-340.
 
-[Download](https://www.bodhilinux.com/download/)
+[Download 1.3Gb](https://www.bodhilinux.com/download/)
 
 **AppPack**
 
-Bodhi Linux AppPack (built on top of Standard), comes with a variety of additional themes, and applications when compared to Standard, these are listed below.
-
-Bodhi Linux AppPack 7.0.0 release features a 5.4.0-156 kernel version.
+Bodhi Linux AppPack Edition is the same as BL7-SE, but comes with a variety of additional themes, and the following applications preinstalled, including...
 
 **Accessories**
 * [Mousepad](https://docs.xfce.org/apps/mousepad/start) Text Editor
@@ -100,7 +102,3 @@ Bodhi Linux AppPack 7.0.0 release features a 5.4.0-156 kernel version.
 And much more !!
 
 [Download](https://www.bodhilinux.com/download/)
-
-**Legacy**
-
-Currently in Beta. Ask on our [forum](https://bodhilinux.boards.net/) or [discord](https://discord.com/invite/pvB7MSf) for the download link to help us road test it!
