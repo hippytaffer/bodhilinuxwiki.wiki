@@ -55,12 +55,12 @@ This team is missing in action...
 
 ## Community moderators
 
+- Gerald "Moss" Bliss
 - Rbt “ylee” Wiley
 - Stefan “the waiter” Uram
 
 This team ensures our community is healthy, vibrant, and safe for all who want to participate.
 
-TODO
 
 ## Contributors
 
