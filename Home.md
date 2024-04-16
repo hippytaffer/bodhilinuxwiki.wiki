@@ -1,7 +1,42 @@
 ## Welcome to the Bodhi Linux Wiki
 
-### Bodhi Linux [7.0.0](https://www.bodhilinux.com/w/release-roadmap/) is the Enlightened Linux Distribution. Built on top of [Ubuntu](http://www.ubuntu.com/) LTS (22.04) featuring the [Moksha Desktop](https://www.bodhilinux.com/moksha-desktop/), Bodhi Linux is known for minimalism, resource efficiency, and user choice.  The [team](https://www.bodhilinux.com/w/the-team/) behind Bodhi Linux works to make the distribution as lean as possible and believes that the end-user should be able to choose the applications that they want rather than have a bunch of pre-installed applications that are unnecessary or unwanted.
+Bodhi Linux [7.0.0](https://www.bodhilinux.com/w/release-roadmap/) is the Enlightened Linux Distribution. Built on top of [Ubuntu](http://www.ubuntu.com/) LTS (22.04) featuring the [Moksha Desktop](https://www.bodhilinux.com/moksha-desktop/), Bodhi Linux is known for minimalism, resource efficiency, and user choice.  The [team](https://www.bodhilinux.com/w/the-team/) behind Bodhi Linux works to make the distribution as lean as possible and believes that the end-user should be able to choose the applications that they want rather than have a bunch of pre-installed applications that are unnecessary or unwanted.
 
-### We hope you enjoy exploring Bodhi Linux!
+We hope you enjoy exploring Bodhi Linux!
+
+[img]
+
+## Getting Started
+
+- [System Requirements](https://www.bodhilinux.com/w/system-Requirements/)
+- [ISOs](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/)
+- [Download Page](https://www.bodhilinux.com/download/)
+- [Installation Instructions](https://www.bodhilinux.com/w/installation-instructions/)
+
+## How To Guides
+
+- [Configure a New Installation](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/)
+- [Switch Keyboard Layouts]()
+
+## Tutorials
+
+## Reference
+
+### Moksha:
+
+- [Virtual Desktops](https://www.bodhilinux.com/w/virtual-desktops/)
+- [Modules, Shelves, and Gadgets](https://www.bodhilinux.com/w/gadgets-modules-and-shelves/)
+- [Themes](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/#Themes)
+- [Keyboard Layouts](https://www.bodhilinux.com/w/switching-keyboard-layouts/)
+- [Profiles](https://www.bodhilinux.com/w/profiles/)
+- [Quick Launcher Module](https://www.bodhilinux.com/w/run-everything/)
+- [Bindings](https://www.bodhilinux.com/w/key-bindings-and-edge-bindings/)
+- [Settings Panel](https://www.bodhilinux.com/w/enlightenment-settings-a-dialog-box-roadmap/)
+- [Menu System](https://www.bodhilinux.com/w/the-menu-system/)
+
+## Explanation
+
+- [Bodhi Linux](https://www.bodhilinux.com/w/what-is-bodhi-linux/)
+- [Moksha](https://www.bodhilinux.com/w/what-is-bodhi-linux/)
 
 
