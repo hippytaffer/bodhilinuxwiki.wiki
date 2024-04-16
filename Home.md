@@ -20,6 +20,8 @@ We hope you enjoy exploring Bodhi Linux!
 
 ## Tutorials
 
+- [Create a Persisitent BL7 USB with Ventoy](https://www.bodhilinux.com/w/installation-instructions/)
+
 ## Reference
 
 - [Virtual Desktops](https://www.bodhilinux.com/w/virtual-desktops/)
