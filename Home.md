@@ -13,7 +13,7 @@ We hope you enjoy exploring Bodhi Linux!
 - [Download Page](https://www.bodhilinux.com/download/)
 - [Installation Instructions](https://www.bodhilinux.com/w/installation-instructions/)
 
-## How To Guides
+## How To
 
 - [Configure a New Installation](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/)
 - [Switch Keyboard Layouts]()
