@@ -56,6 +56,7 @@ This team is missing in action...
 ## Community moderators
 
 - Gerald "Moss" Bliss
+- William "Wimc" McIntosh
 - Jose "Codernic" Manimala
 - Rbt “ylee” Wiley
 - Stefan “the waiter” Uram
