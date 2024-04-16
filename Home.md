@@ -22,8 +22,6 @@ We hope you enjoy exploring Bodhi Linux!
 
 ## Reference
 
-### Moksha:
-
 - [Virtual Desktops](https://www.bodhilinux.com/w/virtual-desktops/)
 - [Modules, Shelves, and Gadgets](https://www.bodhilinux.com/w/gadgets-modules-and-shelves/)
 - [Themes](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/#Themes)
