@@ -1,4 +1,4 @@
-The following are instructions for installing Bodhi Linux on to your computer from a working Linux/Windows system via a USB drive.
+ for installing Bodhi Linux on to your computer from a working Linux/Windows system via a USB drive.
 
 Bodhi Linux utilizes a Live Environment which you lets you “try before you buy” – that is, you can use Bodhi Linux without actually installing it.  Note that any changes made in the Live Environment will not be saved across a reboot**. Following instructions through Sections I, II, and III will allow you to enter the Live Environment.
 
