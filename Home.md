@@ -10,12 +10,12 @@ We hope you enjoy exploring Bodhi Linux!
 
 ## How To
 
-- [Install Bodhi Linux](https://www.bodhilinux.com/w/installation-instructions/)
 - [Configure a New Installation](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/)
 - [Switch Keyboard Layouts]()
 
 ## Tutorials
 
+- [Install Bodhi Linux](https://www.bodhilinux.com/w/installation-instructions/)
 - [Create a Persisitent BL7 USB with Ventoy](https://www.bodhilinux.com/w/installation-instructions/)
 
 ## Reference
