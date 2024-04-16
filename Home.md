@@ -6,15 +6,11 @@ We hope you enjoy exploring Bodhi Linux!
 
 [img]
 
-## Getting Started
-
-- [System Requirements](https://www.bodhilinux.com/w/system-Requirements/)
-- [ISOs](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/)
-- [Download Page](https://www.bodhilinux.com/download/)
-- [Installation Instructions](https://www.bodhilinux.com/w/installation-instructions/)
+[Download Bodhi Linux](https://www.bodhilinux.com/download/)
 
 ## How To
 
+- [Install Bodhi Linux](https://www.bodhilinux.com/w/installation-instructions/)
 - [Configure a New Installation](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/)
 - [Switch Keyboard Layouts]()
 
@@ -23,6 +19,13 @@ We hope you enjoy exploring Bodhi Linux!
 - [Create a Persisitent BL7 USB with Ventoy](https://www.bodhilinux.com/w/installation-instructions/)
 
 ## Reference
+
+### General
+
+- [System Requirements](https://www.bodhilinux.com/w/system-Requirements/)
+- [ISOs](https://www.bodhilinux.com/w/selecting-the-correct-iso-image/)
+
+### Moksha
 
 - [Bindings](https://www.bodhilinux.com/w/key-bindings-and-edge-bindings/)
 - [Keyboard Layouts](https://www.bodhilinux.com/w/switching-keyboard-layouts/)
