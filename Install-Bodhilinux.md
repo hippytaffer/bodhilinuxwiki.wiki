@@ -1,6 +1,4 @@
- for installing Bodhi Linux on to your computer from a working Linux/Windows system via a USB drive.
-
-Bodhi Linux utilizes a Live Environment which you lets you “try before you buy” – that is, you can use Bodhi Linux without actually installing it.  Note that any changes made in the Live Environment will not be saved across a reboot**. Following instructions through Sections I, II, and III will allow you to enter the Live Environment.
+This tutorial will guide you through the steps required to installing Bodhi Linux on a laptop or desktop PC.
 
 Note: Starting with Bodhi Linux 7.0, the GRUB bootloader (GRUB 2.06) from our Ubuntu 22.04 base will not detect other Operating Systems already installed on your system. Please see [Why won’t GRUB detect my other OSes](https://www.bodhilinux.com/w/why-wont-grub-detect-my-other-oses/) for more information including a work around.
 
