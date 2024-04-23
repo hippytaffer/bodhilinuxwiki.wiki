@@ -1,0 +1,19 @@
+In the ever-expanding landscape of desktop environments for Linux-based operating systems, Moksha stands out as a testament to elegance, speed, and flexibility. Developed as a fork of the Enlightenment 17 (E17) desktop environment, Moksha inherits the innovative features and powerful capabilities of its predecessor while introducing its own unique enhancements and optimizations.
+
+### A Legacy of Enlightenment
+At the heart of the Moksha desktop environment lies a rich heritage rooted in the Enlightenment project. Originally conceived as a window manager for X11 systems, Enlightenment quickly evolved into a full-fledged desktop environment known for its stunning visual effects, customizable interface, and efficient resource utilization. With the release of Enlightenment 17, the project reached a new milestone, offering users a modern, feature-rich desktop experience that pushed the boundaries of what was possible in terms of both design and functionality.
+
+Building upon this legacy, Moksha takes the core principles and philosophies of Enlightenment and refines them further, resulting in a desktop environment that is both lightweight and powerful. By leveraging the Enlightenment Foundation Libraries (EFL), Moksha inherits a robust set of tools and utilities that enable developers to create responsive, visually appealing applications while maintaining a small footprint and minimal system overhead.
+
+### Fast and Lightweight
+One of the defining characteristics of the Moksha desktop environment is its exceptional speed and lightweightness. Unlike some of its more resource-intensive counterparts, Moksha is designed to run efficiently on a wide range of hardware configurations, including older computers and low-powered devices. By prioritizing performance optimization and resource management, Moksha ensures a smooth and responsive user experience without compromising on speed or functionality.
+
+At the core of Moksha's lightweight design is its efficient use of system resources, including memory and CPU utilization. By minimizing unnecessary background processes and streamlining code execution, Moksha maximizes system performance while minimizing system overhead. This makes it an ideal choice for users seeking a fast, nimble desktop environment that doesn't sacrifice usability or aesthetics.
+
+### Preserving Look and Feel
+Despite its focus on speed and efficiency, Moksha remains committed to preserving the look and feel that users have come to expect. From its sleek, modern interface to its customizable themes, Modules and visual effects, Moksha delivers a visually stunning desktop experience that rivals even the most polished desktop environments.
+
+One of the key strengths of Moksha is its flexibility and customization options, allowing users to tailor their desktop environment to suit their individual preferences and workflows. Whether you prefer a minimalist, distraction-free interface or a more visually rich and immersive experience, Moksha provides the tools and resources to create a personalized environment that reflects your unique style and personality.
+
+### Conclusion
+The Moksha desktop environment represents a perfect blend of speed, lightweightness, and elegance, making it a compelling choice for users seeking a fast, responsive, and visually appealing desktop experience. With its roots in the Enlightenment project and its commitment to performance optimization and user customization, Moksha stands as a shining example of what a modern desktop environment can achieve. Whether you're a seasoned Linux enthusiast or a newcomer to the world of open-source software, Moksha allows you to explore a world of possibilities and unleash your creativity on the desktop.
