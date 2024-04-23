@@ -8,6 +8,11 @@ We hope you enjoy exploring Bodhi Linux!
 
 [Download Bodhi Linux](https://www.bodhilinux.com/download/)
 
+## About
+
+- [Bodhi Linux]()
+- [Moksha]()
+
 ## How To
 
 - [Configure a New Installation](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/)
@@ -68,10 +73,3 @@ We hope you enjoy exploring Bodhi Linux!
 - [Wincontrol]()
 - [Winlist-ng]()
 - [Winselector]()
-
-## Explanation
-
-- [Bodhi Linux](https://www.bodhilinux.com/w/what-is-bodhi-linux/)
-- [Moksha](https://www.bodhilinux.com/w/what-is-bodhi-linux/)
-
-
