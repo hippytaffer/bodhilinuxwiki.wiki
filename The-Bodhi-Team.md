@@ -57,6 +57,7 @@ This team is missing in action...
 
 - Gerald "Moss" Bliss
 - William "Wimc" McIntosh
+- Nakib "Nakib_9" Ahmed
 - Jose "Codernic" Manimala
 - Rbt “ylee” Wiley
 - Stefan “the waiter” Uram
