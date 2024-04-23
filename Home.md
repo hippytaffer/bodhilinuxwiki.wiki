@@ -32,11 +32,12 @@ We hope you enjoy exploring Bodhi Linux!
 - [Main Menu Layout](https://www.bodhilinux.com/w/the-menu-system/)
 - [Modules, Shelves, and Gadgets](https://www.bodhilinux.com/w/gadgets-modules-and-shelves/)
 - [Profiles](https://www.bodhilinux.com/w/profiles/)
-- [Quick Launcher Module](https://www.bodhilinux.com/w/run-everything/)
 - [Settings Panel](https://www.bodhilinux.com/w/enlightenment-settings-a-dialog-box-roadmap/)
 - [Themes](https://www.bodhilinux.com/w/configuring-your-new-bodhi-system/#Themes)
 - [Virtual Desktops](https://www.bodhilinux.com/w/virtual-desktops/)
 
+### Modules
+- [Quick Launcher Module](https://www.bodhilinux.com/w/run-everything/)
 
 ## Explanation
 
