@@ -30,7 +30,7 @@ We hope you enjoy exploring Bodhi Linux!
 - [Bindings](https://www.bodhilinux.com/w/key-bindings-and-edge-bindings/)
 - [Keyboard Layouts](https://www.bodhilinux.com/w/switching-keyboard-layouts/)
 - [Main Menu Layout](https://www.bodhilinux.com/w/the-menu-system/)
-- [Modules, Shelves, and Gadgets](https://www.bodhilinux.com/w/gadgets-modules-and-shelves/) {These should be separated}
+- [Modules, Shelves, and Gadgets](https://www.bodhilinux.com/w/gadgets-modules-and-shelves/)
 - [Profiles](https://www.bodhilinux.com/w/profiles/)
 - [Quick Launcher Module](https://www.bodhilinux.com/w/run-everything/)
 - [Settings Panel](https://www.bodhilinux.com/w/enlightenment-settings-a-dialog-box-roadmap/)
