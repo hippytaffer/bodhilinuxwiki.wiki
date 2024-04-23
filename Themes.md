@@ -36,7 +36,8 @@ Alternatively, to install and individual theme, add the name to the end of the c
 ### Changing Moksha Themes
 
 1. Open the Theme Selector:
-   - Quick Launcher: Press Superkey+Space, type "theme", and press Enter.
+- Quick Launcher: Press Superkey+Space, type "theme", and press Enter.
+
 or
    ```
    Main Menu > Settings > Theme
@@ -53,7 +54,8 @@ or
 GTK themes control items like panel color, window backgrounds, and buttons. Here's how to change them:
 
 1. Open the Application Theme:
-   - Quick Launcher: Press Superkey>+Space, type "Application Theme", and press Enter.
+- Quick Launcher: Press Superkey+Space, type "Application Theme", and press Enter.
+
 or
    ```
    Menu > Settings > Settings Panel > Look > Application Theme
@@ -70,10 +72,11 @@ or
 Icon themes change the display icons on shelves, menus, file manager, etc. Here's how to change them:
 
 1. Open the Application Theme Settings:
-   - Quick Launcher: Press Superkey>+Space>, type "Application Theme", and press Enter.
+   - Quick Launcher: Press Superkey+Space, type "Application Theme", and press Enter.
+
 or
    ```
-   Menu > Settings > Settings Panel > Look > Application Theme
+   Main Menu > Settings > Settings Panel > Look > Application Theme
    ```
 
 2. In the Application Theme Settings window, go to the "Icons" tab.
